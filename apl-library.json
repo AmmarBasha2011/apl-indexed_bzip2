@@ -1,0 +1,20 @@
+{
+  "name": "indexed_bzip2",
+  "package": "indexed_bzip2",
+  "version": "1.0.0",
+  "title": "مكتبة indexed_bzip2 — مكتبة indexed_bzip2 للغة APL للغة APL",
+  "description": "مكتبة indexed_bzip2 للغة APL. كلمات عربية للغة APL تلف حزمة indexed_bzip2.",
+  "entry": "indexed_bzip2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "indexed_bzip2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "indexed_bzip2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-indexed_bzip2"
+}
