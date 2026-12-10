@@ -3,7 +3,7 @@
  "package": "indexed_bzip2",
  "version": "1.0.0",
  "title": "مكتبة indexed_bzip2 للغة APL",
- "description": "مكتبة indexed_bzip2 للغة APL. كلمات عربية للغة APL تلف حزمة indexed_bzip2.",
+ "description": "وصول عشوائي سريع إلى ملفات bzip2 بأسماء عربية: القراءة من أي موضع وإغلاق الملف.",
  "entry": "indexed_bzip2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
